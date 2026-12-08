@@ -81,4 +81,13 @@ p { margin: 0 0 14px; }
 .skills > div { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; }
 .skills p { margin: 0; color: var(--muted); font-size: .95rem; }
 
+.modules { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 18px; }
+.modules h4 { margin: 0 0 6px; font-size: .85rem; text-transform: uppercase; letter-spacing: .08em; color: var(--accent); }
+.modules ul { list-style: none; margin: 0; padding: 0; }
+.modules li {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 14px;
+  margin: 0; padding: 7px 0; border-bottom: 1px solid var(--border); font-size: .93rem;
+}
+.modules li b { color: var(--accent); min-width: 1.2em; text-align: right; }
+
 footer { text-align: center; color: var(--muted); padding-top: 40px; padding-bottom: 40px; font-size: .9rem; }
